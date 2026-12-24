@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mokainvest</title>
+  <meta name="description" content="Mokainvest — patient, long-term investing.">
+  <link rel="canonical" href="https://mokainvest.com/">
+  <meta property="og:title" content="Mokainvest">
+  <meta property="og:description" content="Patient, long-term investing.">
+  <meta property="og:url" content="https://mokainvest.com/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233b2a20'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' text-anchor='middle' fill='%23f3e9dc'%3EM%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #f7f2ea;
+      --ink: #2a1f18;
+      --muted: #6b5a4c;
+      --accent: #8a5a3b;
+      --rule: #e2d6c6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1b1511;
+        --ink: #f1e8dc;
+        --muted: #b6a493;
+        --accent: #d39b6f;
+        --rule: #3a2e25;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header, main, footer {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header { padding-top: 32px; }
+    .brand {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22px;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand span { color: var(--accent); }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-top: 64px;
+      padding-bottom: 64px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: normal;
+      font-size: clamp(36px, 7vw, 60px);
+      line-height: 1.1;
+      margin: 0 0 24px;
+      letter-spacing: -0.01em;
+    }
+    .lede {
+      font-size: 20px;
+      color: var(--muted);
+      max-width: 34em;
+      margin: 0 0 40px;
+    }
+    .points {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+      border-top: 1px solid var(--rule);
+      padding-top: 32px;
+      margin: 0;
+      list-style: none;
+      padding-left: 0;
+    }
+    .points h2 {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin: 0 0 8px;
+      font-weight: 600;
+    }
+    .points p { margin: 0; color: var(--muted); font-size: 16px; }
+    footer {
+      padding-bottom: 32px;
+      font-size: 14px;
+      color: var(--muted);
+      border-top: 1px solid var(--rule);
+      padding-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">moka<span>invest</span></a>
+  </header>
+
+  <main>
+    <h1>Patient capital,<br>thoughtfully placed.</h1>
+    <p class="lede">Mokainvest is a small, independent investment venture focused on the long term. More here soon.</p>
+
+    <ul class="points">
+      <li>
+        <h2>Long-term</h2>
+        <p>Measured in years, not quarters.</p>
+      </li>
+      <li>
+        <h2>Focused</h2>
+        <p>Fewer, better-understood decisions.</p>
+      </li>
+      <li>
+        <h2>Independent</h2>
+        <p>Built carefully, one step at a time.</p>
+      </li>
+    </ul>
+  </main>
+
+  <footer>
+    &copy; <span id="y">2026</span> Mokainvest. This site is informational only and is not an offer or investment advice.
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
